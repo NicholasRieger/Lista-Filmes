@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    min-height: 100vh;
+    /* fallback universal */
+    min-height: 100svh;
+    /* Safari/iOS: viewport “pequena” estável */
+    min-height: 100dvh;
+    /* modernos: viewport dinâmica (ajusta com barra) */
+    overflow-x: hidden;
+    width: 100%;
+}
+
+body{
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: rgb(111, 111, 203);
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-flow: column;
+}
+
+.container h1{
+    margin-bottom: 10px;
+}
+
+.container label{
+    text-align: center;
+    font-size: 1.25em;
+}
+
+.container button{
+    margin-top: 5px;
+    width: 100px;
+    align-self: center;
+}
